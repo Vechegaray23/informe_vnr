@@ -1,0 +1,54 @@
+
+% Packages & Document Configurations
+\documentclass[twocolumn]{NobArticle}
+\runninghead{Shortened Running Article Title}
+\footertext{\textit{Journal X} (2023) 12:684}
+
+% Title
+\title{Proyecto VNR}
+
+% Authors
+\author{
+    Author One\textsuperscript{1} 
+    %Author Two\textsuperscript{3} 
+    %and Author Three\textsuperscript{1}
+}
+
+% Affiliations
+\date{
+    \textsuperscript{\textbf{1}}
+    School of Computer Science, The University of City \\ %\textsuperscript{\textbf{2}}
+    %Computer Science Department, The University of City \\ \textsuperscript{\textbf{3}}
+    %Computer Science Department, The University of Village
+}
+
+% Abstract
+\renewcommand{\maketitlehookd}{%
+\begin{abstract}
+    \noindent Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent porttitor arcu luctus, imperdiet urna iaculis, mattis eros. 
+    \medskip
+
+    \small{\textbf{Index Terms:} Keyword A, Keyword B, Keyword C.}
+\end{abstract}
+}
+
+\begin{document}
+
+\small
+\maketitle
+
+\input{Sections/01-Introduction}
+\input{Sections/02-Problema}
+\input{Sections/03-Objetivos}
+\input{Sections/04-Estado_del_arte}
+\input{Sections/05-Solucion}
+\input{Sections/06-Resultados}
+
+
+
+\section*{Acknowledgements}
+This research received support during the XXX course, instructed by Professor XXX, PhD at the School of XXX, XXX.
+
+\printbibliography
+
+\end{document}
